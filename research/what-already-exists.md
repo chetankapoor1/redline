@@ -1,0 +1,91 @@
+# Agent 3 — What Already Exists
+
+## Method (searches used: 12, pages read: 9)
+
+12 web searches used (hard limit reached — stopped there). 9 pages fetched directly (of these, 3 hit HTTP 403 on G2 review pages and returned no content — g2.com/products/spellbook/reviews, g2.com/products/legalon/reviews, g2.com/products/shepherdstack-llc-pact/discuss — so those complaints are sourced from search-engine summaries of G2/aggregator content instead, and are flagged as such below). Stopped once 8 well-sourced product/market findings were assembled, per instructions.
+
+Caveat on method: several "AI answer" search summaries (from Google/Bing-style search APIs) cite hyperstart.com, layer3labs.io, techsuggest.io, aivortex.io, etc. — third-party legal-tech blogs that themselves aggregate pricing estimates rather than vendor-confirmed numbers. Where a number came from one of these secondary aggregators rather than the vendor or a primary review site, that is noted explicitly.
+
+## Products
+
+### ToS;DR (Terms of Service; Didn't Read) — individual / free / nonprofit
+- **What it does:** Volunteer/community project that reads Terms of Service and Privacy Policies for popular web services, tags specific clauses as "good," "neutral," "bad," or "blocker," and assigns each service an overall letter grade A (best) to E (worst). Ships a browser extension (Chrome, Edge, Safari, Firefox, Opera) that shows a site's grade while you browse. It does NOT read your personal/individual contracts — it only covers pre-analyzed, popular third-party services' ToS/privacy policies.
+- **Targets:** Individual consumers browsing the web; not usable on a private lease, freelance agreement, or NDA.
+- **Price:** Free (volunteer/nonprofit project).
+- **Most common complaint:** Not found in review-site format — ToS;DR is a nonprofit community project, not a commercial product, so it has no G2/Capterra/Trustpilot review presence to draw a sourced complaint from. Its structurally evident limitation (from its own methodology page) is coverage: only services that volunteer curators have manually reviewed are graded, so long-tail/private documents are entirely out of scope.
+- **Source(s):** https://tosdr.org/en , https://en.wikipedia.org/wiki/Terms_of_Service;_Didn%27t_Read
+
+### Spellbook — AI-native, law firm / in-house legal (SMB–enterprise)
+- **What it does:** Microsoft Word add-in that uses AI to draft and review contracts in-line — flags risk, suggests redlines, and checks language against playbooks, working inside the lawyer's existing Word workflow rather than a standalone portal.
+- **Targets:** In-house legal teams and law firms (not consumers); pitched at the "lawyer/legal-ops" persona.
+- **Price:** Not publicly listed — every quote is customized. A third-party legal-tech blog (Hyperstart) estimates $20–40/user/month entry-level and ~$179/user/month mid-tier, but Spellbook itself does not publish this — treat as an unconfirmed third-party estimate, not a vendor-stated price. Routes buyers to a 7-day free trial or a sales demo.
+- **Most common complaint:** Per G2/TrustRadius-derived summaries, users report the AI "sometimes glitches and is prone to making mistakes, so you have to be vigilant," plus formatting-consistency issues in generated output; custom/opaque pricing and lack of full contract-lifecycle-management (CLM) features are also cited as limitations. (Direct G2 review page fetch returned HTTP 403; this is drawn from a search-engine summary of G2/TrustRadius content, not a page I read directly.)
+- **Source(s):** https://www.g2.com/products/spellbook/reviews , https://www.hyperstart.com/blog/spellbook-pricing/
+
+### Robin AI — AI-native, enterprise / law firm
+- **What it does:** AI-driven contract review and negotiation platform — reviews agreements for risk, generates "red-flag" reports, and is used to speed up review/negotiation cycles (reported 75% drafting-time reduction, 50% faster deal closures in vendor-cited case studies).
+- **Targets:** Enterprise legal teams and law firms handling contract negotiation at volume.
+- **Price:** No single confirmed number; third-party sources place Reports-tier pricing near $5,000/year, with large enterprise deployments reported in the $30,000–$80,000/year range. Not vendor-published — contact-sales model.
+- **Most common complaint:** Reported complaint that the AI "often misunderstands the phrasing of legal theory," alongside general concern about hallucination risk in complex contracts and the need for human oversight, which adds back review time.
+- **Source(s):** https://www.g2.com/products/robin-2025-07-08/reviews , https://www.layer3labs.io/guides/robin-ai-explained
+
+### LawGeex — incumbent, enterprise
+- **What it does:** Automated pre-signature contract review — compares incoming contracts against a company's approved playbook/standard language, auto-approves or flags deviations, and reports on contract-review status/metrics at volume. Positions itself as the market leader in automated review of high-volume routine commercial contracts (named users include eBay, HP per its own site).
+- **Targets:** Legal, compliance, sales, HR, procurement and ops teams at large (F1000-scale) companies — explicitly enterprise, not SMB or individual.
+- **Price:** Contact sales only — confirmed directly on its Capterra listing, which shows no public starting price. Source: https://www.capterra.com/p/170181/LawGeex/
+- **Most common complaint:** Not found. LawGeex's Capterra page shows 0.0 rating from 0 user reviews as of this research (August 2026) — despite being widely cited in blog roundups as the "leader" in this category, it has essentially no public review-site footprint on Capterra. This absence is itself a finding, not a gap in my search.
+- **Source(s):** https://www.capterra.com/p/170181/LawGeex/ , https://www.lawgeex.com/
+
+### Ironclad / Juro / Evisort — enterprise CLM incumbents
+- **What it does:** Full contract-lifecycle-management (CLM) platforms — templated self-serve contract generation, approval workflows, a searchable contract repository, e-signature, and (increasingly) AI-assisted review/extraction bolted onto the CLM core. Evisort was acquired by Workday in October 2024 and now operates inside Workday's finance/HR platform rather than as a standalone product.
+- **Targets:** Enterprise (Ironclad) down to growth-stage companies (Juro markets itself as the non-enterprise-complexity alternative); none targets individual consumers.
+- **Price:** Ironclad: reported $30K–250K/year for enterprise deployments (third-party estimate, contact-sales required for an actual quote). Juro: advertised from $25/user/month, with small-team packages reportedly under $10,000/year — the most SMB-accessible price point found among CLM incumbents. Evisort: no independent pricing found post-Workday acquisition.
+- **Most common complaint:** Ironclad — a "steep learning curve" during implementation, and a repository/search experience users describe as "finicky" and dependent on correct tagging at upload time ("if a contract wasn't tagged perfectly... finding it later feels a bit like a scavenger hunt"); pricing called out as a barrier for smaller businesses.
+- **Source(s):** https://www.g2.com/products/ironclad/reviews , https://www.capterra.com/p/162319/Ironclad/reviews/ , https://www.vendr.com/marketplace/ironclad , https://www.genieai.co/en-us/comparisons/genie-ai-vs-rocket-lawyer (Juro pricing context)
+
+### LegalOn — AI-native, individual professional AND enterprise
+- **What it does:** Pairs AI contract review with guidance content written by practicing attorneys ("Playbooks") to flag nuanced risk and insert one-click redlines inside Word; claims 3,800+ legal-team customers; raised $130M+ from Goldman Sachs, Sequoia, SoftBank.
+- **Targets:** Notably, LegalOn sells to solo/individual legal professionals as well as teams — but the "Individual" tier is priced for a practicing lawyer, not a consumer.
+- **Price:** Individual plan: $550/month for unlimited reviews, unlimited AI assistant, full playbook access. Team/enterprise pricing requires direct sales contact. This is the clearest example found of a vendor offering a named "individual" tier — but at $550/month it is priced for a solo attorney's practice, not a renter or freelancer.
+- **Most common complaint:** Per search-engine synthesis of G2/SoftwareReviews content (direct G2 fetch returned HTTP 403, so not independently verified by me): significant time investment required to set up custom Playbooks before the tool is useful, occasional false positives requiring human double-checking, and cost cited as high by some customers.
+- **Source(s):** https://www.g2.com/products/legalon/reviews , https://directory.lawnext.com/products/legalon-technologies/ , https://www.softwarereviews.com/products/legalon-ai-review?c_id=498
+
+### DoNotPay — individual consumer ("robot lawyer")
+- **What it does:** Broader consumer legal/admin self-help app (fights parking tickets, cancels subscriptions, generates demand letters, disputes charges) that has marketed itself as an "AI lawyer" / "world's first robot lawyer"; not a dedicated contract-clause-analysis tool, but the most prominent existing individual-consumer "AI does law for you" brand, and directly relevant as a cautionary case.
+- **Targets:** Individual consumers.
+- **Price:** Subscription-based; Trustpilot complaints reference recurring charges in the $36–$72/month range being disputed by users.
+- **Most common complaint:** Verbatim from Trustpilot: *"charged me twice without ever getting access to use the service"*; *"[still] being charged in 2025"* after a cancellation attempted in March 2024; a "Burner Phone" feature reported as "didn't work at all"; a "Wait on Hold" feature advertised but described as not existing; free trials "automatically converting to paid subscriptions" without clear consent. Overall Trustpilot rating 1.8/5, with 73% of ratings at 1 star. Separately, the FTC finalized a consent order against DoNotPay in February 2025 over deceptive claims that its AI could substitute for a real lawyer, and it faces a California class action (Price v. DoNotPay) alleging unauthorized practice of law.
+- **Source(s):** https://www.trustpilot.com/review/donotpay.com , https://www.ftc.gov/system/files/ftc_gov/pdf/DoNotPayInc-Complaint.pdf
+
+### Pact / LegalBoof / and a cluster of small iOS "AI contract checker" wrapper apps — individual / freelancer / renter, self-serve
+- **What it does (Pact, by Shepherdstack LLC — the most fleshed-out example):** Upload or scan a lease, NDA, freelance contract, or vendor deal; get a clause-by-clause severity rating (high/medium/low/info), plain-English explanations of each clause, suggested alternative/replacement language for risky clauses, and side-by-side redline comparison between two contract versions, all in-app in under 60 seconds, with an AI Q&A feature to ask questions about the uploaded document. This is functionally very close to the Redline concept. LegalBoof (a similar, smaller app) adds AI-generated document drafting (15+ document types: leases, NDAs, wills, etc.) on top of similar review/risk-scoring/plain-English features. Both explicitly claim documents are processed and not stored on servers. Multiple near-identical competitors exist in the same App Store niche (Contract Analyzer AI / "Contract AI・Analyzer & Advisor", ContractClarifyAI, ContractShieldAI, "AI 계약서 분석기" (Korean-market clone)) — this is a crowded, low-differentiation micro-niche, not a one-off.
+- **Targets:** Explicitly renters, freelancers, small-business owners, and employees reviewing their own employment contracts — i.e., exactly the self-serve individual/SMB segment the Redline hypothesis is asking about.
+- **Price:** Pact: free tier plus consumable tokens (5 tokens/$4.99, 10/$7.99, 20/$12.99) or a $49.99/year unlimited option, no subscription required, tokens don't expire. LegalBoof: free with in-app purchases — $4.99/week, $9.99/month, or $99.99/year, 3-day free trial. Both are iOS-only (no Android, no web version) as of this research.
+- **Most common complaint:** Not found — this is itself a finding. Pact shows no negative reviews surfaced on its App Store page (one visible review is positive); LegalBoof's page states outright "This app hasn't received enough ratings or reviews to display an overview." Neither product has a G2, Capterra, or Trustpilot presence (the G2 "discuss" page that exists for Pact/Shepherdstack returned HTTP 403 and could not be read). This suggests this niche is either very new, very low-volume, or both — there is no mature incumbent yet at this exact price point and segment.
+- **Source(s):** https://www.usepact.org/ , https://apps.apple.com/us/app/-/id6751629648 , https://apps.apple.com/us/app/id6743517917 , https://www.g2.com/products/shepherdstack-llc-pact/discuss (403, unreadable)
+
+## The self-serve / individual segment — is it served?
+
+Sort of, but thinly and immaturely. Two distinct sub-segments turned up:
+
+1. **"Individual professional" pricing that is really still B2B-adjacent**: LegalOn's $550/month "Individual" tier and Genie AI's $39.99–69.99/month consumer/business tiers (genieai.co) are the closest incumbents come to self-serve, but LegalOn's price point puts it out of reach for a renter or freelancer, and Genie AI is oriented around document *generation* and templates (2,000+ templates, e-signature) more than deep clause-risk analysis of a document the user didn't create.
+2. **True consumer-priced apps exist and do almost exactly what Redline proposes**: Pact and LegalBoof (both found via App Store search, not mainstream tech press) already offer plain-English clause explanations, severity-rated risk flags, suggested counter-language, and document comparison, at $5–$100/year, targeted explicitly at renters/freelancers/small business. They appear to have very low visibility (no mainstream review-site presence, minimal App Store review volume) and are iOS-only — no Android, no web app found for either. This is a real, if currently small and fragmented, existing entrant into exactly the gap the Redline hypothesis is testing, not a greenfield.
+3. **DoNotPay** occupies adjacent consumer territory (legal self-help broadly) but is not principally a contract-clause-analysis tool, and its trust/regulatory problems (FTC consent order, 1.8/5 Trustpilot, class action) are a cautionary tale about consumer trust in "AI does law for you" branding specifically.
+4. The default competitor for an individual today, per secondary sources (aline.co, theceolegalloft.com), is simply pasting a contract into ChatGPT/Claude directly — free, general-purpose, but explicitly flagged in that coverage as risky because (a) most contracts carry confidentiality clauses that uploading to a public chatbot may itself violate, and (b) general-purpose chatbots don't reliably account for jurisdiction-specific law. I could not find a Reddit/HN thread with verbatim user complaints about this workflow within my search budget (see below) — this observation is sourced to legal-industry blog commentary, not a forum, and should be weighted accordingly.
+
+## Where the incumbents look weak
+
+- **Opacity of pricing across the board**: Spellbook, Robin AI, LawGeex, and Ironclad all withhold pricing behind "contact sales," even for what are often mid-market deal sizes — this is a real point of friction that a transparent self-serve price could exploit.
+- **AI reliability caveats persist even at the high end**: Robin AI and Spellbook reviews both surface hallucination/mistake concerns despite being sold to sophisticated legal buyers who are supposed to catch such errors — suggesting the underlying reliability problem isn't segment-specific.
+- **Enterprise CLM usability complaints (Ironclad) center on repository/search UX**, not on the AI review quality itself — a different failure mode than what an individual-document reader tool like Redline would need to solve.
+- **LawGeex's near-total absence of public reviews**, despite being called a "market leader" in blog content, suggests limited penetration or a closed-book enterprise sales motion with little grassroots/self-serve visibility — a pattern across most of the enterprise names here.
+- **No incumbent found combines Redline's specific bundle** (plain-English explainer + severity-flagged risk with exact source sentence quoted + counter-offer drafting + document-scoped Q&A) at a truly consumer self-serve price with a mainstream (non-niche-App-Store) reputation. Pact/LegalBoof come closest on feature set but appear to have minimal market traction so far.
+
+## What I could not find
+
+- Verbatim, sourced complaints for **Juro** (beyond a search-summary characterization) and for **Evisort** post-Workday-acquisition — not directly fetched within budget.
+- Any pricing or review data for **Harvey**, **Kira**, **Luminance**, **Clearbrief**, **Loio**, or **ClauseBase** — named in the brief but not reached before hitting the 12-search cap; genuinely not researched, not "found to not exist."
+- A **Reddit or Hacker News thread** with verbatim individual complaints about using ChatGPT/Claude to review a personal contract or lease — searched for directly (query: reddit "used ChatGPT" contract review lease risky clause legaladvice) and found no matching thread; the "default competitor" observation above rests on secondary legal-blog commentary, not primary forum evidence.
+- Confirmed, vendor-stated (rather than third-party-estimated) pricing for **Ironclad**, **Robin AI**, and **Spellbook** — all three only have contact-sales or third-party-blog-estimated numbers.
+- Any G2 review-page content directly (Spellbook, LegalOn, and the Pact discuss page all returned HTTP 403 on fetch) — complaint text for those three is sourced to search-engine summaries of that G2 content, one step removed from the primary source, and flagged as such above.
+- Specific research on **DocuSign/Lexion, Genie AI's direct review-site complaint text, Rocket Lawyer, LegalZoom, and LawDepot's individual contract-review offerings** — Genie AI and Rocket Lawyer/LawDepot appeared only in comparison-page search snippets, not independently verified via a direct fetch, given the search budget was exhausted at 12.
